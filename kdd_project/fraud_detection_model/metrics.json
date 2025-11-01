@@ -1,0 +1,14 @@
+{
+  "model_type": "Random Forest",
+  "roc_auc": 1.0,
+  "business_impact": {
+    "True Negatives": 1819,
+    "False Positives": 0,
+    "False Negatives": 0,
+    "True Positives": 1781,
+    "Cost of False Positives": 0.0,
+    "Cost of Missed Fraud": 0.0,
+    "Savings from Prevented Fraud": 1781000.0,
+    "Net Savings": 1781000.0
+  }
+}

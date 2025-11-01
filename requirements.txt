@@ -1,0 +1,37 @@
+# Core Data Science Libraries
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=0.24.0
+scipy>=1.7.0
+
+# Machine Learning Extensions
+imbalanced-learn>=0.8.0
+xgboost>=1.4.0
+lightgbm>=3.2.0
+
+# Visualization Libraries
+matplotlib>=3.4.0
+seaborn>=0.11.0
+plotly>=5.1.0
+
+# Jupyter and Extensions
+jupyter>=1.0.0
+ipykernel>=6.0.0
+notebook>=6.4.0
+
+# Model Persistence
+joblib>=1.0.0
+pickle-mixin>=1.0.2
+
+# Utility Libraries
+tqdm>=4.61.0
+python-dotenv>=0.19.0
+
+# API Development (for model deployment)
+fastapi>=0.68.0
+uvicorn>=0.15.0
+python-multipart>=0.0.5
+
+# Testing and Documentation
+pytest>=6.2.0
+sphinx>=4.0.0
