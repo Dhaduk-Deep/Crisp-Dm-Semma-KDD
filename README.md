@@ -1,5 +1,9 @@
 # Data Science Methodologies Implementation
 
+📝 **Read the detailed comparison article on Medium**: [CRISP-DM vs SEMMA vs KDD: Choosing the Right Data Science Process](https://medium.com/@deepbharatbhai.dhaduk/crisp-dm-vs-semma-vs-kdd-choosing-the-right-data-science-process-865f3b609085)
+
+🎥 **Watch the video tutorial**: [Coming Soon]
+
 This project implements three major data science methodologies using different datasets and use cases:
 
 ## 1. CRISP-DM Project
